@@ -2,7 +2,10 @@ import { useLocalStorage } from "../hooks/useLocalStorage";
 
 function Form() {
 
+  // Persist the user's name between page refreshes
   const [name, setName] = useLocalStorage("name", "");
+
+  // Persist the service number between page refreshes
   const [serviceNumber, setServiceNumber] = useLocalStorage("serviceNumber", "")
 
 
